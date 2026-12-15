@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://timilehin-oyinlola.github.io/sitemap.xml
